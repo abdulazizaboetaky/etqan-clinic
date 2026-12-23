@@ -1,0 +1,11 @@
+:root{--bg:#0C2A24;--paper:#F1EFE8;--accent:#C98A5B;--display:'Cairo';--body:'Almarai'}
+.hero-art .contour{position:absolute;inset:0}
+.hero-art svg{width:100%;height:100%}
+.hero-art svg path{fill:none;stroke:color-mix(in srgb,var(--accent) 55%,transparent);stroke-width:1.4;stroke-dasharray:900;stroke-dashoffset:calc(900 - var(--p)*900)}
+.hero-art .halo{position:absolute;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 22%,transparent),transparent 62%);inset-block-start:-18vw;inset-inline-start:-10vw}
+.hero-fig::after{background:linear-gradient(200deg,transparent 45%,color-mix(in srgb,var(--bg) 72%,transparent))}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.branch{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:26px 0;border-bottom:1px solid color-mix(in srgb,var(--paper) 14%,transparent)}
+.branch h3{font-size:24px}
+.branch .tel{font-family:var(--display);font-weight:900;direction:ltr;font-size:20px;color:var(--accent)}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.branch{grid-template-columns:1fr}}
